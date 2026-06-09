@@ -1,0 +1,42 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bin/
+obj/
+Generated_Code/
+
+# Visual Studio / Rider specific
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.log
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Entity Framework and migrations
+*.sqlite
+*.sdf
+App_Data/
+
+# Testing
+TestResults/
+*.trx
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db

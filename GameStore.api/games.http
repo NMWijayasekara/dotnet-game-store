@@ -1,0 +1,38 @@
+GET http://localhost:5046/games
+
+
+###
+GET http://localhost:5046/games/2
+
+###
+POST http://localhost:5046/games
+Content-Type: application/json
+
+{
+    "name": "Street Fighter",
+    "genreId": 1,
+    "price": 49.99,
+    "releaseDate": "2023-10-20"
+}
+
+###
+PUT http://localhost:5046/games/2
+Content-Type: application/json
+
+{
+    "name": "Street Fighter II",
+    "genreId": 1,
+    "price": 59.99,
+    "releaseDate": "2023-10-20"
+}
+
+
+###
+DELETE http://localhost:5046/games/2
+
+
+###
+GET http://localhost:5046/genres
+
+###
+GET http://localhost:5046/genres/1
